@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  *,
+  ::before,
+  ::after {
+    border-color: #dedfd7;
+  }
+
+  body {
+    @apply antialiased font-sans text-sm;
+    margin: 0;
+    background: #f3f4ef;
+    color: #1d261f;
+  }
+
+  ::selection {
+    background: #d9eb72;
+    color: #17211d;
+  }
+
+  input,
+  select,
+  textarea {
+    color-scheme: light;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: #c9ccc3;
+    border-radius: 999px;
+  }
+}
